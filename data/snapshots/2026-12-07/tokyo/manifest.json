@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "target_date": "2026-12-07",
-  "collection_mode": "manual",
+  "collection_mode": "scheduled",
   "generated_at": "2026-12-07T09:13:59+09:00",
   "collector_version": "2.0.0",
   "location": {
@@ -52,8 +52,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "bb688acd5bb9ccac3fc8b8dedb8e3dd5fee5b8161b14cd26cf82b94736f1ff95",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -71,8 +71,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "037d86662108cfb991bcb05b04a5be3f36c868e510d7d88831dfc3cf72db30e6",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -90,8 +90,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "33b13773e4422c278effe21ad0662781b1dc648ae6df92fb1a19e444023e2804",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -109,8 +109,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "431535fb5db62dd7b79d8f2aef58d95b1208862f0a181f7ba169e18238fe0efc",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -128,8 +128,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "e4f56778b8b1f7786d2bb5af71b2f044cecaed720b8634e99c5f4e22d7bf41f0",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -147,8 +147,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "23e442459b16308a18149942d34bcc4a569e4bcd2e74e71972961f97840344a3",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -166,8 +166,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "2a01d8326132b6a434417a28331428bc9c4952dc963fa6b705dafb83e91a3b5d",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -185,8 +185,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "5d3f96d504b703731450c28fa50e23c1972859e72814b9feaf37e73c91b44b61",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -204,8 +204,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "663bc623a2b0433b1a99bda35d871ed36771de913ba30aad7bb4e55113c8b13b",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -223,8 +223,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "ec3063e20510b68035f5446a58466c1908d3351c970c477301429fae1d83f970",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -242,8 +242,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "4099e26f6c33f768f0bbd825b2e9c0b0edf22687b6ed445bbee0d4409b0a6037",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -261,8 +261,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "323c3062324c357b049045c1cbb396c61ae4032bfd0c51a6414b6b17b60250c8",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -280,8 +280,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "df5aac0e893a63600a3ebdee1b7e68e50bcaabc59723309466d614a4c02d1faa",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -299,8 +299,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "5dbb773169a1297b3eeb594fe85903873652c0b212f7bdd6706db3042f7041e1",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -318,8 +318,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "b61f5a27bd7fa772bdd785b1e14fba85ff818ad6ea3446f3b2690c4be9f8043f",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -337,8 +337,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "36fe895cd4626732add3c5ac977e496f6450b4c7c216b85c8cb859dcaed42da7",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -356,8 +356,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "044234ef552727e78fbe3761f001455ea273fd3bfe15d4e98dc927170601c670",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -375,8 +375,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "038f6b6c1d2214966fd9ea00c67b4768c74e30b09874dda6e216fd49b220908f",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -394,8 +394,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "1240e072175f1701aa9e7e2712a0bbd43c8e079de20f3d96dc8cde8e147f2cd2",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -413,8 +413,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "d410a3266f0da09a53b0932db384b05e26f7a32a458e7e0b743e265774512083",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     },
@@ -432,8 +432,8 @@
       "valid_from": null,
       "valid_to": null,
       "content_hash": "edc71f1012447f7f9fe2cd08d851a4e860888e7d09e6f531e9205515f62b176c",
-      "cache_hit": false,
-      "status": "success",
+      "cache_hit": true,
+      "status": "cached",
       "error": null,
       "used_by_llm": true
     }
@@ -441,7 +441,7 @@
   "llm": {
     "status": "success",
     "model": "gemini-flash-latest",
-    "generated_at": "2026-12-07T09:14:55+09:00",
+    "generated_at": "2026-12-07T12:15:50+09:00",
     "input_sources": [
       "amedas",
       "weather-map",

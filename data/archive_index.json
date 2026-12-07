@@ -14,7 +14,7 @@
         "airport_icao": "RJTT",
         "airport_name": "東京国際"
       },
-      "collection_mode": "manual",
+      "collection_mode": "scheduled",
       "generated_at": "2026-12-07T09:13:59+09:00",
       "sources": [
         "amedas",
